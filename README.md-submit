@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professionals Summit 2026 — Official Digital Invitation | PSF Hyderabad</title>
+  <meta name="description" content="Official Digital Invitation to the 5th Annual Professionals Summit 2026: Thriving in a Changing World: Career, Life & Society. Sunday, 13 December 2026 at FTCCI, Hyderabad." />
+
+  <!-- Open Graph / WhatsApp & LinkedIn Luxury Link Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Professionals Summit 2026 — Official Digital Invitation" />
+  <meta property="og:description" content="5th Annual Edition • Thriving in a Changing World: Career, Life & Society. Sunday, 13 December 2026 • FTCCI, Lakdikapul, Hyderabad." />
+  <meta property="og:url" content="https://www.professionalssummit.com/" />
+  <meta name="theme-color" content="#0B3B2E" />
+
+  <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF9F6',
+            ivory: '#F2EFE9',
+            emeraldDeep: '#0B3B2E',
+            emeraldBotanical: '#146C53',
+            emeraldSoft: '#E6F0EC',
+            goldHeritage: '#B8860B',
+            goldFoil: '#D4AF37',
+            charcoalSlate: '#141A18',
+            mutedSlate: '#4A5551'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          boxShadow: {
+            envelope: '0 24px 60px -15px rgba(11, 59, 46, 0.12), 0 4px 20px -2px rgba(184, 134, 11, 0.08)',
+            card: '0 10px 30px -10px rgba(11, 59, 46, 0.08)',
+            pass: '0 28px 65px -12px rgba(11, 59, 46, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Editorial Styling & Custom Botanical Micro-details */
+    :root {
+      --bg-canvas: #FAF9F6;
+      --bg-card: #F2EFE9;
+      --emerald-deep: #0B3B2E;
+      --emerald-botanical: #146C53;
+      --gold-heritage: #B8860B;
+      --text-primary: #141A18;
+      --hairline: rgba(11, 59, 46, 0.14);
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ambient Botanical Radial Glow */
+    .botanical-glow {
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(20, 108, 83, 0.07) 0%, transparent 45%),
+        radial-gradient(circle at 85% 25%, rgba(184, 134, 11, 0.06) 0%, transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(11, 59, 46, 0.05) 0%, transparent 50%);
+    }
+
+    /* Subtle Engraved Paper Pattern */
+    .paper-texture {
+      background-image: radial-gradient(rgba(11, 59, 46, 0.045) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Hairline Utility */
+    .hairline-border {
+      border: 1px solid rgba(11, 59, 46, 0.14);
+    }
+
+    .hairline-gold {
+      border: 1px solid rgba(184, 134, 11, 0.38);
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Accordion Smooth Transition */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s ease-out;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-chevron {
+      transition: transform 0.28s ease;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Gold Foil Shimmer on Digital Pass */
+    .gold-foil-gradient {
+      background: linear-gradient(135deg, #B8860B 0%, #E2C15A 45%, #B8860B 75%, #8F6504 100%);
+    }
+
+    /* Circular MSK Emblem Framing & Non-Intrusive Watermark Protection */
+    .msk-emblem-frame {
+      border-radius: 9999px;
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+    }
+    .msk-watermark {
+      pointer-events: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF9F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(11, 59, 46, 0.28);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0B3B2E;
+    }
+  </style>
+
+  <!-- Early Emblem Fallback Definition (Runs Before Body <img> Elements Parse) -->
+  <script>
+    window.handleMskEmblemFallback = function (imgEl) {
+      if (!imgEl || !imgEl.parentElement) return;
+      var container = imgEl.parentElement;
+      container.innerHTML =
+        '<svg viewBox="0 0 200 200" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MSK Mohammed Shafi Khan Emblem">' +
+          '<defs>' +
+            '<radialGradient id="mskBgGrad" cx="50%" cy="45%" r="55%">' +
+              '<stop offset="0%" stop-color="#2E1503"/>' +
+              '<stop offset="65%" stop-color="#140A02"/>' +
+              '<stop offset="100%" stop-color="#070504"/>' +
+            '</radialGradient>' +
+            '<linearGradient id="mskGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">' +
+              '<stop offset="0%" stop-color="#F6DF84"/>' +
+              '<stop offset="45%" stop-color="#D4AF37"/>' +
+              '<stop offset="80%" stop-color="#B8860B"/>' +
+              '<stop offset="100%" stop-color="#F3D675"/>' +
+            '</linearGradient>' +
+          '</defs>' +
+          '<circle cx="100" cy="100" r="98" fill="url(#mskBgGrad)" stroke="url(#mskGoldGrad)" stroke-width="5"/>' +
+          '<circle cx="100" cy="100" r="91" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2"/>' +
+          '<polygon points="100,26 119,74 170,76 130,107 144,155 100,126 56,155 70,107 30,76 81,74" fill="none" stroke="url(#mskGoldGrad)" stroke-width="4" stroke-linejoin="round"/>' +
+          '<rect x="54" y="79" width="92" height="36" rx="6" fill="#120902" fill-opacity="0.88"/>' +
+          '<text x="100" y="106" text-anchor="middle" fill="url(#mskGoldGrad)" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="31" letter-spacing="2">MSK</text>' +
+          '<line x1="48" y1="138" x2="152" y2="138" stroke="url(#mskGoldGrad)" stroke-width="1" stroke-opacity="0.7"/>' +
+          '<text x="100" y="153" text-anchor="middle" fill="url(#mskGoldGrad)" font-family="Cormorant Garamond, Georgia, serif" font-weight="700" font-size="10.5" letter-spacing="1.1">MOHAMMED SHAFI KHAN ®</text>' +
+        '</svg>';
+    };
+  </script>
+</head>
+<body class="botanical-glow selection:bg-emeraldDeep selection:text-alabaster">
+
+  <!-- =====================================================================
+       1. PERSONALIZED GUEST TIER RIBBON & TIER PREVIEW SWITCHER
+       ===================================================================== -->
+  <div id="tier-ribbon" class="bg-emeraldDeep text-alabaster border-b border-goldFoil/30 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+      <!-- Active Tier Announcement -->
+      <div class="flex items-center gap-2.5 text-center sm:text-left">
+        <span class="inline-block w-2 h-2 rounded-full bg-goldFoil animate-pulse"></span>
+        <span id="tier-banner-text" class="font-mono tracking-wider uppercase text-[11px] sm:text-xs text-alabaster/95">
+          OFFICIAL DIGITAL INVITATION • 5TH ANNUAL EDITION • FTCCI HYDERABAD
+        </span>
+      </div>
+
+      <!-- Discreet Interactive Tier Preview Pill -->
+      <div class="flex items-center gap-1.5 bg-black/25 px-2.5 py-1 rounded-full border border-white/10">
+        <span class="text-[10px] font-mono uppercase tracking-wider text-alabaster/70 mr-1">Preview Invite Tier:</span>
+        <button type="button" data-tier-btn="standard" class="tier-switch-btn px-2.5 py-0.5 rounded-full text-[11px] font-medium transition cursor-pointer bg-goldFoil text-emeraldDeep font-semibold">
+          Standard
+        </button>
+        <button type="button" data-tier-btn="vip" class="tier-switch-btn px-2.5 py-0.5 rounded-full text-[11px] font-medium transition cursor-pointer text-alabaster/80 hover:text-white">
+          VIP
+        </button>
+        <button type="button" data-tier-btn="speaker" class="tier-switch-btn px-2.5 py-0.5 rounded-full text-[11px] font-medium transition cursor-pointer text-alabaster/80 hover:text-white">
+          Speaker
+        </button>
+        <button type="button" data-tier-btn="delegate" class="tier-switch-btn px-2.5 py-0.5 rounded-full text-[11px] font-medium transition cursor-pointer text-alabaster/80 hover:text-white">
+          Delegate
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       STICKY EDITORIAL NAVIGATION
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-alabaster/90 backdrop-blur-md border-b border-emeraldDeep/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Brand Monogram Emblem -->
+      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-emeraldDeep flex items-center justify-center shadow-sm border border-goldFoil/40 group-hover:scale-105 transition-transform">
+          <!-- Custom Botanical Geometric Crest SVG -->
+          <svg class="w-6 h-6 text-goldFoil" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="4" y="4" width="28" height="28" rx="6" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.65" />
+            <path d="M18 7L26 18L18 29L10 18L18 7Z" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="18" cy="18" r="3.2" fill="#FAF9F6" />
+          </svg>
+        </div>
+        <div>
+          <div class="font-mono text-[10px] tracking-[0.2em] uppercase text-goldHeritage font-semibold">PSF HYDERABAD</div>
+          <div class="font-serif text-lg sm:text-xl font-bold tracking-tight text-emeraldDeep leading-none">
+            Professionals Summit <span class="italic font-semibold text-emeraldBotanical">2026</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-charcoalSlate/85">
+        <a href="#about-section" class="hover:text-emeraldBotanical transition-colors">Invitation</a>
+        <a href="#pillars-section" class="hover:text-emeraldBotanical transition-colors">5 Pillars</a>
+        <a href="#speakers-section" class="hover:text-emeraldBotanical transition-colors">Speakers</a>
+        <a href="#schedule-section" class="hover:text-emeraldBotanical transition-colors">Schedule</a>
+        <a href="#venue-faq-section" class="hover:text-emeraldBotanical transition-colors">Venue &amp; FAQ</a>
+      </nav>
+
+      <!-- Desktop & Mobile Primary CTA -->
+      <div class="flex items-center gap-2.5">
+        <a href="#rsvp-section" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-emeraldBotanical hover:bg-emeraldDeep text-alabaster text-xs sm:text-sm font-semibold shadow-sm transition-all duration-200">
+          <span>Confirm RSVP</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Navigation Menu" aria-expanded="false" class="md:hidden p-2.5 rounded-xl hairline-border bg-ivory/70 text-emeraldDeep hover:bg-ivory">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-alabaster border-t border-emeraldDeep/10 px-4 py-4 space-y-2">
+      <a href="#about-section" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoalSlate hover:bg-ivory">Executive Invitation</a>
+      <a href="#pillars-section" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoalSlate hover:bg-ivory">The 5 Summit Pillars</a>
+      <a href="#speakers-section" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoalSlate hover:bg-ivory">Distinguished Speakers</a>
+      <a href="#schedule-section" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoalSlate hover:bg-ivory">Full-Day Schedule (8 Sessions)</a>
+      <a href="#venue-faq-section" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-charcoalSlate hover:bg-ivory">Venue, Dress Code &amp; FAQ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================================
+         2. HERO SECTION (THE ENGRAVED DIGITAL ENVELOPE)
+         ===================================================================== -->
+    <section class="relative pt-8 pb-16 sm:pt-12 sm:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-5xl mx-auto">
+        <!-- Engraved Digital Envelope Card -->
+        <div class="relative rounded-3xl bg-alabaster paper-texture shadow-envelope hairline-gold p-6 sm:p-12 lg:p-16 overflow-hidden">
+          <!-- Inner Architectural Double Hairline Frame -->
+          <div class="pointer-events-none absolute inset-3 sm:inset-5 rounded-2xl border border-emeraldDeep/15"></div>
+
+          <!-- Decorative Botanical Corner Ornaments (Top Left & Bottom Right) -->
+          <svg class="pointer-events-none absolute top-4 left-4 w-14 h-14 text-goldHeritage/45" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+            <path d="M2 36V10C2 5.58172 5.58172 2 10 2H36" stroke="currentColor" stroke-width="1.5" />
+            <path d="M10 22C10 15.3726 15.3726 10 22 10" stroke="#146C53" stroke-width="1.2" />
+            <circle cx="10" cy="10" r="2.5" fill="currentColor" />
+          </svg>
+          <svg class="pointer-events-none absolute bottom-4 right-4 w-14 h-14 text-goldHeritage/45 rotate-180" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+            <path d="M2 36V10C2 5.58172 5.58172 2 10 2H36" stroke="currentColor" stroke-width="1.5" />
+            <path d="M10 22C10 15.3726 15.3726 10 22 10" stroke="#146C53" stroke-width="1.2" />
+            <circle cx="10" cy="10" r="2.5" fill="currentColor" />
+          </svg>
+
+          <!-- Centered Invitation Content -->
+          <div class="relative z-10 text-center max-w-3xl mx-auto">
+            <!-- Crest Seal -->
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emeraldDeep text-goldFoil shadow-md border border-goldFoil/50 mb-6">
+              <svg class="w-9 h-9" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2" />
+                <path d="M20 6L30 20L20 34L10 20L20 6Z" stroke="currentColor" stroke-width="1.5" />
+                <path d="M20 12C22.5 16 22.5 24 20 28C17.5 24 17.5 16 20 12Z" fill="#FAF9F6" fill-opacity="0.9" />
+              </svg>
+            </div>
+
+            <!-- Eyebrow Tag -->
+            <div class="mb-4">
+              <span id="hero-eyebrow" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-ivory hairline-gold font-mono text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-emeraldDeep">
+                BY INVITATION &amp; REGISTRATION • 5TH ANNUAL EDITION
+              </span>
+            </div>
+
+            <!-- Host Attribution -->
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-mutedSlate mb-2">
+              PSF HYDERABAD CORDIALLY INVITES YOU TO
+            </p>
+
+            <!-- Main Serif Headline -->
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-emeraldDeep tracking-tight leading-[1.05] mb-4">
+              Professionals Summit <span class="text-emeraldBotanical">2026</span>
+            </h1>
+
+            <!-- Heritage Gold Italic Theme -->
+            <p class="font-serif italic text-xl sm:text-3xl text-goldHeritage font-semibold leading-snug mb-4">
+              “Thriving in a Changing World: Career, Life &amp; Society”
+            </p>
+
+            <!-- Core Subtitle -->
+            <p class="text-sm sm:text-base text-mutedSlate max-w-2xl mx-auto leading-relaxed mb-8">
+              Balancing professional ambition, emotional well-being, family responsibilities, and social commitment in an era of rapid transformation.
+            </p>
+
+            <!-- Official Date & Venue Monospace Pills -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-9">
+              <div class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-4 py-2.5 rounded-xl bg-ivory hairline-border font-mono text-xs sm:text-[13px] text-emeraldDeep font-medium">
+                <svg class="w-4 h-4 text-emeraldBotanical shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <span>SUNDAY, 13 DECEMBER 2026 • 9:00 AM – 5:30 PM IST</span>
+              </div>
+
+              <div class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-4 py-2.5 rounded-xl bg-ivory hairline-border font-mono text-xs sm:text-[13px] text-emeraldDeep font-medium">
+                <svg class="w-4 h-4 text-goldHeritage shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M12 21s-6-5.686-6-10a6 6 0 1 1 12 0c0 4.314-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.5" />
+                </svg>
+                <span>FTCCI, LAKDIKAPUL, HYDERABAD</span>
+              </div>
+            </div>
+
+            <!-- Live Monospace Countdown Timer -->
+            <div id="countdown-container" class="mb-9">
+              <div class="font-mono text-[10px] uppercase tracking-[0.22em] text-mutedSlate mb-3">
+                TIME REMAINING UNTIL OPENING GAVEL
+              </div>
+              <div id="countdown-grid" class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto">
+                <div class="rounded-2xl bg-emeraldDeep text-alabaster p-3 sm:p-4 border border-goldFoil/30 shadow-sm">
+                  <div id="cd-days" class="font-mono text-2xl sm:text-3xl font
